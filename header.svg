@@ -1,51 +1,85 @@
-<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="310" viewBox="0 0 1000 310" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="310" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#040907"/>
-      <stop offset="50%" stop-color="#062c22"/>
-      <stop offset="100%" stop-color="#041c18"/>
+      <stop offset="60%" stop-color="#061611"/>
+      <stop offset="100%" stop-color="#040e0b"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="48%" r="45%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.10"/>
+    <radialGradient id="aura1" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#14b8a6" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#040907" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="titleGrad" x1="250" y1="0" x2="750" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#d1fae5"/>
-      <stop offset="100%" stop-color="#34d399"/>
+    <radialGradient id="aura2" cx="12%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#040907" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
     </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#059669" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#10b981" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#2dd4bf" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#34d399" fill-opacity="0.14"/>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#34d399" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect width="1000" height="220" rx="16" fill="url(#bg)"/>
-  <rect width="1000" height="220" rx="16" fill="url(#dots)"/>
-  <rect width="1000" height="220" rx="16" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="15.25" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect width="1000" height="310" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="310" rx="16" fill="url(#grid)"/>
+  <rect width="1000" height="310" rx="16" fill="url(#aura1)"/>
+  <rect width="1000" height="310" rx="16" fill="url(#aura2)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="308.5" rx="15.25" stroke="#34d399" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="120" y="0" width="760" height="2" fill="url(#topLine)"/>
 
-  <!-- Subtle top & bottom emerald waves -->
-  <path d="M0 176 C220 144, 380 206, 600 172 C780 144, 900 184, 1000 162 L1000 220 L0 220 Z" fill="url(#wave)" fill-opacity="0.38"/>
-  <path d="M0 188 C260 212, 460 156, 700 188 C840 206, 930 178, 1000 184 L1000 220 L0 220 Z" fill="#040907" fill-opacity="0.6"/>
-
-  <!-- Eyebrow label -->
-  <text x="500" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="3.5" fill="#34d399">
-    DEVELOPER BILASPUR  •  ASHISHMEHAR.IN
+  <circle cx="52" cy="40" r="4.5" fill="#34d399"/>
+  <circle cx="52" cy="40" r="8" fill="#34d399" fill-opacity="0.18"/>
+  <text x="68" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#34d399">
+    ASHISH MEHAR  ·  FOUNDER, DEVELOPER BILASPUR
+  </text>
+  <text x="952" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#fbbf24">
+    BILASPUR, IN
   </text>
 
-  <!-- Main Heading -->
-  <text x="500" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="url(#titleGrad)">
-    Ashish Mehar
+  <text x="48" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#f8fafc">
+    I engineer <tspan fill="url(#mint)">full-stack software,</tspan>
+  </text>
+  <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#f8fafc">
+    <tspan fill="url(#mint)">AI agents</tspan> &amp; real-world web systems.
   </text>
 
-  <!-- Subtitle -->
-  <text x="500" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#a7f3d0">
-    Full-Stack &amp; AI Systems Engineer  ·  Bilaspur, Chhattisgarh, India
+  <text x="48" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#a8a29e">
+    React 19 &amp; TypeScript · Express Serverless &amp; UPI Webhooks · Autonomous Scrapers · Computer Vision AI
   </text>
+
+  <line x1="48" y1="218" x2="952" y2="218" stroke="#34d399" stroke-opacity="0.16" stroke-width="1"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="48" y="254" font-size="28" font-weight="700" fill="#ffffff">7+</text>
+    <text x="48" y="274" font-size="12.5" font-weight="600" fill="#e2e8f0">Live Platforms Shipped</text>
+    <text x="48" y="290" font-size="11" fill="#78716c">EdTech, AI, News &amp; Events</text>
+
+    <line x1="262" y1="234" x2="262" y2="290" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="286" y="254" font-size="28" font-weight="700" fill="#34d399">1,333+</text>
+    <text x="286" y="274" font-size="12.5" font-weight="600" fill="#e2e8f0">Bilingual CBT MCQs</text>
+    <text x="286" y="290" font-size="11" fill="#78716c">EN/HI exams + UPI unlocks</text>
+
+    <line x1="504" y1="234" x2="504" y2="290" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="528" y="254" font-size="28" font-weight="700" fill="#fbbf24">68+</text>
+    <text x="528" y="274" font-size="12.5" font-weight="600" fill="#e2e8f0">Automated Data Sources</text>
+    <text x="528" y="290" font-size="11" fill="#78716c">AI-deduped every 15 mins</text>
+
+    <line x1="752" y1="234" x2="752" y2="290" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="776" y="254" font-size="28" font-weight="700" fill="#ffffff">6+</text>
+    <text x="776" y="274" font-size="12.5" font-weight="600" fill="#e2e8f0">Open-Source AI Repos</text>
+    <text x="776" y="290" font-size="11" fill="#78716c">Vision, agents &amp; pipelines</text>
+  </g>
 </svg>
