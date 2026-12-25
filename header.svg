@@ -1,0 +1,51 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040907"/>
+      <stop offset="50%" stop-color="#062c22"/>
+      <stop offset="100%" stop-color="#041c18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#040907" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="250" y1="0" x2="750" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#d1fae5"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#34d399" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="220" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="220" rx="16" fill="url(#dots)"/>
+  <rect width="1000" height="220" rx="16" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="15.25" stroke="#10b981" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Subtle top & bottom emerald waves -->
+  <path d="M0 176 C220 144, 380 206, 600 172 C780 144, 900 184, 1000 162 L1000 220 L0 220 Z" fill="url(#wave)" fill-opacity="0.38"/>
+  <path d="M0 188 C260 212, 460 156, 700 188 C840 206, 930 178, 1000 184 L1000 220 L0 220 Z" fill="#040907" fill-opacity="0.6"/>
+
+  <!-- Eyebrow label -->
+  <text x="500" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="3.5" fill="#34d399">
+    DEVELOPER BILASPUR  •  ASHISHMEHAR.IN
+  </text>
+
+  <!-- Main Heading -->
+  <text x="500" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="url(#titleGrad)">
+    Ashish Mehar
+  </text>
+
+  <!-- Subtitle -->
+  <text x="500" y="154" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#a7f3d0">
+    Full-Stack &amp; AI Systems Engineer  ·  Bilaspur, Chhattisgarh, India
+  </text>
+</svg>
